@@ -1,0 +1,8 @@
+# Adds the host journal as a 4th source:  make up-journal
+services:
+  alloy:
+    volumes:
+      - ./alloy/journal.alloy.optional:/etc/alloy/journal.alloy:ro
+      - /var/log/journal:/var/log/journal:ro
+      - /run/log/journal:/run/log/journal:ro
+      - /etc/machine-id:/etc/machine-id:ro
